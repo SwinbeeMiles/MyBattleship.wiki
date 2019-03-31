@@ -1,3 +1,5 @@
+Documented by: Toh Jie Jin
+
 ## Online converter: (Source - http://converter.telerik.com/)
 ### Pros - 
 * Easy to access and use
