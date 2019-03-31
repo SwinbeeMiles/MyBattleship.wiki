@@ -4,11 +4,19 @@ Within the directory for the game (which is referred to as version 1.0 by Team D
 
 ![](https://user-images.githubusercontent.com/48502434/55289494-2f2e3e80-53fa-11e9-8017-40864d490a0c.png)
 
+
+***
+
+
 1. "Bin"
 
 Within the “Bin” folder is the “Debug” folder which contains the necessary files for the game to be executed without the need for the source code. This allows the game to be shared as a stand-alone software. Along with the executable file for the game is the “Resources” folder which contains the assets that the game depend on.
 
 ![](https://user-images.githubusercontent.com/48502434/55289495-2fc6d500-53fa-11e9-8c61-db5bda7ed088.png)
+
+
+***
+
 
 2. "Lib"
 
@@ -16,11 +24,19 @@ The “Lib” directory contains the necessary Swingame library, that is the Swi
 
 ![](https://user-images.githubusercontent.com/48502434/55289497-305f6b80-53fa-11e9-8532-8c76636995a1.png)
 
+
+***
+
+
 3. "Resources"
 
 Similar to the “Resources” folder within “Bin”, the “Resources” directory is responsible for storing the assets that game rely on to function. The difference being is that the source code, which will be discussed after this, relies on assets stored in these assets as the game is programmed to fetch its assets from this directory.
 
 ![](https://user-images.githubusercontent.com/48502434/55289496-2fc6d500-53fa-11e9-8cca-a23ed282676d.png)
+
+
+***
+
 
 4. "Src"
 
@@ -63,5 +79,9 @@ The files are described as follows:
 * ShipName.vb – Stores the enumerations for the different types of ships.
 * Tile.vb – Stores the logic for the tiles within the grid. The tile is able to tell whether if it has been shot before or if it has a ship that’s deployed on it.
 * TileView.vb – Stores the enumerations for the different types of tiles that the tiles can represent.
+
+
+***
+
 
 Aside from the files that have been mentioned, the game also contains the corresponding shell scripts for building, cleaning, and running the game. A README file is added for the convenience of the player that describes what the game requires for it to run (can be read in the "Code" tab in this repository). The original developers for the game are listed in the "contributors.txt".
