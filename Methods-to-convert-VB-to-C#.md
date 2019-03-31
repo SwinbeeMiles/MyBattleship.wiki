@@ -1,20 +1,20 @@
-Online converter: (Source - Telerik converter)
-Pros - 
+## Online converter: (Source - Telerik converter)
+### Pros - 
 * Easy to access and use
 * No need to download anything to use
 * Provide side to side review upon conversion
-Cons - 
+### Cons - 
 * Does not accept files (have to copy and paste codes into the website yourself one at a time)
 * Might not be accurate/reliable
 
-Add-on extension in Visual Studio: (Source - https://github.com/icsharpcode/CodeConverter)
-Pros - 
+## Add-on extension in Visual Studio: (Source - https://github.com/icsharpcode/CodeConverter)
+### Pros - 
 * Can control how much codes you want to convert at once which mean it can complete conversion more quickly than the online converter 
 * Frequently updated represents it might be more reliable and accurate than an online converter 
 * Uses another output window for review
-Cons - 
+### Cons - 
 * Uses Visual Studio whereas this project uses Xamarin
 * Requires a considerable amount of setup
 
-Things to note:
+## Things to note:
 There is no perfect conversion, codes might need a little to a lot of adjustment to make it run properly and as expected depending on the state of the code that is to be converted.
