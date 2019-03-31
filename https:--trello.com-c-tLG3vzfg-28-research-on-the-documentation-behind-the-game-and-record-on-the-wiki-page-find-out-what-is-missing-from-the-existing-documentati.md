@@ -200,7 +200,8 @@ Public Module GameController
     Private Sub GridChanged(ByVal sender As Object, ByVal args As 
     EventArgs) 
 
-                                                                               Private Sub PlayHitSequence(ByVal row As Integer, ByVal column As Integer, ByVal showAnimation As Boolean) - MISSING COMMENTS
+    Private Sub PlayHitSequence(ByVal row As Integer, ByVal column As Integer, ByVal showAnimation As Boolean) 
+    - MISSING COMMENTS
 
     ''' <summary>
     ''' Listens for attacks to be completed.
@@ -212,9 +213,8 @@ Public Module GameController
     ''' </remarks>
     Private Sub AttackCompleted(ByVal sender As Object, ByVal result    As AttackResult) 
 
-         Private Sub PlayMissSequence(ByVal row As Integer, ByVal 
-    column As Integer, ByVal showAnimation As Boolean) 
-         - MISSING COMMENTS
+    Private Sub PlayMissSequence(ByVal row As Integer, ByVal column As Integer, ByVal showAnimation As Boolean) 
+    - MISSING COMMENTS
 
     ''' <summary>
     ''' Completes the deployment phase of the game and
@@ -386,7 +386,8 @@ Module GameLogic
 
 Public Module GameResources – MISSING COMMENT
 
-         Private Sub LoadFonts() – MISSING COMMENT
+    Private Sub LoadFonts() – MISSING COMMENT
+
     Private Sub LoadImages() – MISSING COMMENT
 
     Private Sub LoadSounds() – MISSING COMMENT
@@ -430,43 +431,37 @@ Public Module GameResources – MISSING COMMENT
 
     Public Sub LoadResources() 
 
-   Private Sub ShowLoadingScreen() – MISSING COMMENT
+    Private Sub ShowLoadingScreen() – MISSING COMMENT
 
-   Private Sub PlaySwinGameIntro() – MISSING COMMENT
+    Private Sub PlaySwinGameIntro() – MISSING COMMENT
 
-   Private Sub ShowMessage(ByVal message As String, ByVal number 
-   As    Integer) – MISSING COMMENT
+    Private Sub ShowMessage(ByVal message As String, ByVal number As Integer) – MISSING COMMENT
 
-   Private Sub EndLoadingScreen(ByVal width As Integer, ByVal height        As Integer) – MISSING COMMENT
+    Private Sub EndLoadingScreen(ByVal width As Integer, ByVal height As Integer) – MISSING COMMENT
 
-   Private Sub NewFont(ByVal fontName As String, ByVal filename As 
-   String, ByVal size As Integer) – MISSING COMMENT
+    Private Sub NewFont(ByVal fontName As String, ByVal filename As String, ByVal size As Integer) – MISSING COMMENT
 
-   Private Sub NewImage(ByVal imageName As String, ByVal filename As     String) – MISSING COMMENT
+    Private Sub NewImage(ByVal imageName As String, ByVal filename As String) – MISSING COMMENT
 
-   Private Sub NewTransparentColorImage(ByVal imageName As String, 
-   ByVal fileName As String, ByVal transColor As Color) 
+    Private Sub NewTransparentColorImage(ByVal imageName As String, ByVal fileName As String, ByVal transColor As Color) 
+    – MISSING COMMENT
+
+    Private Sub NewTransparentColourImage(ByVal imageName As String, ByVal fileName As String, ByVal transColor As Color) 
       – MISSING COMMENT
 
-   Private Sub NewTransparentColourImage(ByVal imageName As String,
-   ByVal fileName As String, ByVal transColor As Color) 
-      – MISSING COMMENT
+    Private Sub NewSound(ByVal soundName As String, ByVal filename As String) – MISSING COMMENT
 
-   Private Sub NewSound(ByVal soundName As String, ByVal filename 
-   As String) – MISSING COMMENT
+    Private Sub NewMusic(ByVal musicName As String, ByVal filename As String) – MISSING COMMENT
 
-   Private Sub NewMusic(ByVal musicName As String, ByVal filename 
-   As String) – MISSING COMMENT
+    Private Sub FreeFonts() – MISSING COMMENT
 
-   Private Sub FreeFonts() – MISSING COMMENT
+    Private Sub FreeImages() – MISSING COMMENT
 
-   Private Sub FreeImages() – MISSING COMMENT
+    Private Sub FreeSounds() – MISSING COMMENT
 
-   Private Sub FreeSounds() – MISSING COMMENT
+    Private Sub FreeMusic() – MISSING COMMENT
 
-   Private Sub FreeMusic() – MISSING COMMENT
-
-   Public Sub FreeResources() – MISSING COMMENT
+    Public Sub FreeResources() – MISSING COMMENT
 
 
 
@@ -904,21 +899,17 @@ Module UtilityFunctions
     ''' </summary>
     Public Sub DrawBackground() 
 
-   Public Sub AddExplosion(ByVal row As Integer, ByVal col As 
-   Integer) – MISSING COMMENT
+    Public Sub AddExplosion(ByVal row As Integer, ByVal col As Integer) – MISSING COMMENT
 
-   Public Sub AddSplash(ByVal row As Integer, ByVal col As Integer) 
-      – MISSING COMMENT
+    Public Sub AddSplash(ByVal row As Integer, ByVal col As Integer) – MISSING COMMENT
 
-   Private Sub AddAnimation(ByVal row As Integer, ByVal col 
-   As Integer, ByVal image As String) – MISSING COMMENT
+    Private Sub AddAnimation(ByVal row As Integer, ByVal col As Integer, ByVal image As String) – MISSING COMMENT
 
+    Public Sub UpdateAnimations() – MISSING COMMENT
 
-   Public Sub UpdateAnimations() – MISSING COMMENT
+    Public Sub DrawAnimations() – MISSING COMMENT
 
-   Public Sub DrawAnimations() – MISSING COMMENT
-
-   Public Sub DrawAnimationSequence() – MISSING COMMENT
+    Public Sub DrawAnimationSequence() – MISSING COMMENT
 
 
 
