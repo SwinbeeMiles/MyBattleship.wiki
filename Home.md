@@ -1,1 +1,5 @@
 Welcome to the MyBattleship wiki!
+
+This wiki contains all of the necessary information pertaining to the Battleship game. The game is originally downloaded from Swinburne University of Technology Sarawak Campus's blackboard and uploaded onto Github for the purpose of conversion from Visual Basic to C#.
+
+The original version is referred to as version 1.0 by Team Delta/02-team06, the sole contributors for the conversion.
