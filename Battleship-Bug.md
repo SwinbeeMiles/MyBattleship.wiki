@@ -16,7 +16,10 @@ The placement of the ship does not follow the user mouse click. In the image abo
 
 The button in the red circle in the image above look like a redo button, but it randomise the placement of the ship instead. Spamming the button also sometime make an error sound that only happen when you try place a ship at the position that is already taken by other ship.
 
-4. Also, the code grid does not match the grid in the game, the bottom 3 rows coordinate:(0,7) to (0,9)  cannot be click and the 
+4.
+![](https://user-images.githubusercontent.com/48273525/55284262-ca0a1880-5327-11e9-8f6b-5db40a252f09.PNG)
+
+Also, the code grid does not match the grid in the game, the bottom 3 rows coordinate:(0,7) to (0,9)  cannot be click (highlighted by the lime green circle in the image above). The place on top of the grid highlighted by red circle can be click to place the ships. **The coordinate shown in the game when placing a ship in a position taken by other ship seem to be in (Y,X) format instead of (X,Y)**.
 
 ## Missing sound file after game load
 1. 
