@@ -1,3 +1,5 @@
+Documented by: Zikri Dawek
+
 Within the directory for the game (which is referred to as version 1.0 by Team Delta/02-team06), several folders can be found that are responsible for running the game, and it is of utmost importance that these folders and files must be kept as they are in order for the game to function as intended. The following image is a snapshot of the folder structure for the game:
 
 ![](https://user-images.githubusercontent.com/48502434/55289494-2f2e3e80-53fa-11e9-8017-40864d490a0c.png)
@@ -62,4 +64,4 @@ The files are described as follows:
 * Tile.vb – Stores the logic for the tiles within the grid. The tile is able to tell whether if it has been shot before or if it has a ship that’s deployed on it.
 * TileView.vb – Stores the enumerations for the different types of tiles that the tiles can represent.
 
-
+Aside from the files that have been mentioned, the game also contains the corresponding shell scripts for building, cleaning, and running the game. A README file is added for the convenience of the player that describes what the game requires for it to run (can be read in the "Code" tab in this repository). The original developers for the game are listed in the "contributors.txt".
