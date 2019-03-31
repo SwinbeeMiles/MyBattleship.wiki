@@ -9,7 +9,7 @@ At first when the game first loaded, the placement of the ship is vertical,but i
 2.
 ![](https://user-images.githubusercontent.com/48273525/55283916-5f55de80-5321-11e9-9412-01267cd6280e.PNG)
 
-The placement of the ship does not follow the user mouse click. In the image above, the red circle is the box (coordinate 0,0) in the grid where the player clicking at to place his ship but instead the ship is placed at the area highlighted by the lime green circle (coordinate: (3,0) to (3,4).
+The placement of the ship does not follow the user mouse click. In the image above, the red circle is the box (coordinate 0,0) in the grid where the player clicking at to place his ship but instead the ship is placed at the area highlighted by the lime green circle (coordinate: (3,0) to (3,4)).
 
 3. 
 ![](https://user-images.githubusercontent.com/48273525/55284112-e8224980-5324-11e9-8bca-05c7e71726e8.PNG)
