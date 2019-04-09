@@ -6,4 +6,6 @@ This wiki contains all of the necessary information pertaining to the Battleship
 
 The original version is referred to as version 1.0 by Team Delta/02-team06, the sole contributors for the conversion.
 
-Wiki entry 1 - 8 are created during Week 4 of the semester.
+Wiki entry 1 - 8 were created during Week 4 of the semester.
+
+Wiki entry 9 - 11 were created during Week 5 of the semester.
