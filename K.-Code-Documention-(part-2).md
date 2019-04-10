@@ -32,7 +32,36 @@ The following are the newly added comments on the functions and modules that do 
 ## UtilityFunction.cs
 1. AddExplosion(...) - Adds the explosion animation at the given position.
 2. AddSplash(...) - Adds the splash animation at the given position.
-3. AddAnimation(...) - Adds a specificed animation to a given position.
+3. AddAnimation(...) - Adds a specified animation to a given position.
 4. UpdateAnimations() - Updates the animation that has been specified on a select tile.
 5. DrawAnimations() - Draws the animation that that had been specified on a select tile.
 6. DrawAnimationSequence() - Draws the the animation sequence that has been specified on a select tile.
+
+## AIPlayer.cs
+1. AIPlayer(...) - Initializes a new instance of the AIplayer class.
+
+## ISeaGrid.cs
+1. Width - Gets the width.
+2. Height - Gets the height.
+
+## Player.cs
+1. RandomizeDeployment() - Randomizes the deployment for the ships when initiated.
+2. Player(...) - Initializes a new instance of the Player class.
+3. IsDestroyed - Gets a value indicating whether all of the ships are destroyed.
+4. Hits - Gets the number of hits that the player has made.
+5. Score - Gets the player's score.
+6. GetEnumerator1() - Gets the enumerator.
+
+## Ship.cs
+1. Column - Gets the column location of the ship.
+2. Direction - Gets the direction of the ship.
+3. Ship(...) - Initializes a new instance of the Ship class.
+4. Hit() - Increases the hits taken counter if a shot hits the enemy's ship.
+5. IsDestroyed - Gets a value indicating whether a ship is destroyed.
+
+## AIHardPlayer.cs
+1. Target(...) - Initializes a new instance of the Target class.
+2. AIHardPlayer(...) - Initializes a new instance of the AIHardPlayer class.
+
+## AIMediumPlayer.cs
+1. AIMediumPlayer(...) - Initializes a new instance of the AIMediumPlayer class.
