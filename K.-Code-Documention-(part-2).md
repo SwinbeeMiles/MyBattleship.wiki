@@ -30,4 +30,9 @@ The following are the newly added comments on the functions and modules that do 
 20. FreeResource() - Frees up the loaded assets from the process.
 
 ## UtilityFunction.cs
-1. 
+1. AddExplosion(...) - Adds the explosion animation at the given position.
+2. AddSplash(...) - Adds the splash animation at the given position.
+3. AddAnimation(...) - Adds a specificed animation to a given position.
+4. UpdateAnimations() - Updates the animation that has been specified on a select tile.
+5. DrawAnimations() - Draws the animation that that had been specified on a select tile.
+6. DrawAnimationSequence() - Draws the the animation sequence that has been specified on a select tile.
