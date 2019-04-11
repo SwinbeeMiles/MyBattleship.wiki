@@ -10,6 +10,8 @@ Ideas by Tan Woon Jie
 
 2. Ability for aircraft carrier to send 3 fighter out to scout enemy ship position (the user can select 3 coordinates to be scouted by the fighter) and has a cool down duration of 4 turns.
 
+3. (Updated on 11/4/2019) Add the actual Siren.wav sound effect which plays at the start of the game.
+
 ***
 Ideas by Toh Jie Jin
 1. Add different types of "attack", currently the game only allows the player to hit 1 grid at a time. These new types of "attack" can let the player hit more than 1 grid at a time (for example, 2x2 area or 3x3 area) with a limited amount of times used.
