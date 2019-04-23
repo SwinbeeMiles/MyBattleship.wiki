@@ -9,3 +9,5 @@ The original version is referred to as version 1.0 by Team Delta/02-team06, the 
 Wiki entry A - H were created during Week 4 of the semester.
 
 Wiki entry I - K were created during Week 5 of the semester.
+
+Wiki entry L was created during Week 6 of the semester.
