@@ -1,1 +1,1 @@
-- feature 1
+* The selected difficulty is highlighted (Zikri Dawek)
